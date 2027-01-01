@@ -8,11 +8,11 @@
   选好封面，关掉 Tuck。下一次打开访达，熟悉的画面还在。
 </p>
 <p align="center">
-  <a href="https://github.com/ByArsT/Tuck/releases/download/v0.4.1/Tuck-0.4.1-arm64.dmg"><img width="226" height="50" src="./Download.png" alt="下载 Tuck 0.4.1 安装包"></a>
+  <a href="https://github.com/ByArsT/Tuck/releases/download/v0.4.2/Tuck-0.4.2-arm64.dmg"><img width="226" height="50" src="./Download.png" alt="下载 Tuck 0.4.2 安装包"></a>
 </p>
 <p align="center">
   Apple 芯片 · macOS 14 及以上 · 简体中文 · 7.35 MB<br>
-  <a href="./README.en.md">English</a>　·　<a href="https://github.com/ByArsT/Tuck/releases/tag/v0.4.1">版本与校验值</a>　·　<a href="./PRIVACY.md">隐私</a>　·　<a href="https://github.com/ByArsT/Tuck/issues">反馈</a>
+  <a href="./README.en.md">English</a>　·　<a href="https://github.com/ByArsT/Tuck/releases/tag/v0.4.2">版本与校验值</a>　·　<a href="./PRIVACY.md">隐私</a>　·　<a href="https://github.com/ByArsT/Tuck/issues">反馈</a>
 </p>
 
 > **安装前请留意**　这是公开预览版，采用本机临时签名，尚未使用 Developer ID 签名或经 Apple 公证。macOS 可能阻止打开。请只从本项目的 [Releases](https://github.com/ByArsT/Tuck/releases) 下载，核对 SHA-256，并保留系统安全保护。
@@ -38,7 +38,7 @@
   <img src="./Light.png" width="100%" alt="Tuck 编辑器 · 从四个文件夹取材，预览用牛皮纸包裹的报告封面">
 </picture>
 
-1. 打开 [DMG 安装包](https://github.com/ByArsT/Tuck/releases/download/v0.4.1/Tuck-0.4.1-arm64.dmg)，将小猫图标拖到「应用程序」文件夹，复制完成后推出安装盘。
+1. 打开 [DMG 安装包](https://github.com/ByArsT/Tuck/releases/download/v0.4.2/Tuck-0.4.2-arm64.dmg)，将小猫图标拖到「应用程序」文件夹，复制完成后推出安装盘。
 2. 打开 Tuck，拖入文件夹，或按 **⌘O** 多选。可以先试颜色，也可以用 **⌘K** 选择封面来源。预览下方能逐个检查结果。
 3. 确认按钮上的数量，点「应用图标」或按 **⌘↩**。只想留一张透明 PNG，可以按 **⌘E** 导出 1024 × 1024 图像。
 
@@ -53,7 +53,7 @@
 
 Tuck 用 Swift、SwiftUI 和 AppKit 构建，无需账户，退出后没有常驻进程。封面是静态图片。文件夹经同步或分享时，其封面也可能被其他人看到。更多细节见[隐私与本地数据](./PRIVACY.md)。
 
-**0.4.1 改善了连续换色后访达仍显示旧图标的问题。** 替换已有的自定义图标时，可能短暂看到蓝色文件夹。等新封面出现即可。不同系统和磁盘的显示时间会有差异。详见[更新记录与性能实测](./CHANGELOG.md)。
+**0.4.2 取消了连续换色时 0.9 秒的固定等待。** 在同一台 Mac 上，单个文件夹换色的处理时间中位数从 1.01 秒降到约 0.10 秒。访达显示新图标仍可能超过一秒，期间可能短暂看到默认的蓝色文件夹。详见[更新记录与性能实测](./CHANGELOG.md)。
 
 ---
 

@@ -7,7 +7,7 @@
 
 Recognize a folder by the photo, report or note inside it. Tuck gives Finder folders a custom icon and keeps your favorite styles on your Mac. Close Tuck when you are done.
 
-**[Download Tuck 0.4.1 for Apple silicon](https://github.com/ByArsT/Tuck/releases/download/v0.4.1/Tuck-0.4.1-arm64.dmg)** · [Release notes and SHA-256](https://github.com/ByArsT/Tuck/releases/tag/v0.4.1) · [简体中文](./README.md)
+**[Download Tuck 0.4.2 for Apple silicon](https://github.com/ByArsT/Tuck/releases/download/v0.4.2/Tuck-0.4.2-arm64.dmg)** · [Release notes and SHA-256](https://github.com/ByArsT/Tuck/releases/tag/v0.4.2) · [简体中文](./README.md)
 
 Requires macOS 14 or later. The app interface is in Simplified Chinese. This public preview is ad hoc signed. It has no Developer ID signature or Apple notarization, so macOS may block it. Keep system security protections enabled.
 
@@ -25,9 +25,9 @@ Requires macOS 14 or later. The app interface is in Simplified Chinese. This pub
   <img src="./Light.png" width="100%" alt="Previewing a PDF cover in the Tuck editor">
 </picture>
 
-## Finder refresh in 0.4.1
+## Faster color changes in 0.4.2
 
-This update addresses an issue where Finder could keep showing the old color after several edits. When replacing a custom icon, you may briefly see the default blue folder. The extra wait applies only when replacing one custom icon with another. See the [timings and test coverage](./CHANGELOG.md).
+Tuck now continues as soon as Finder replies, removing the fixed 0.9-second wait when replacing a custom icon. On one M4 Mac, median processing time fell from 1.01 seconds to about 0.10 seconds per folder. Finder can still take over a second to show the new color. You may briefly see a blue folder. If Finder times out, Tuck keeps a backup. Select the folder later and press **⌘R** to try restoring the previous icon. See the [timings and test coverage](./CHANGELOG.md).
 
 ## Privacy and storage
 
