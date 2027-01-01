@@ -7,7 +7,7 @@
 
 Recognize a folder by the photo, report or note inside it. Tuck gives Finder folders a custom icon and keeps your favorite styles on your Mac. Close Tuck when you are done.
 
-**[Download Tuck 0.4.0 for Apple silicon](https://github.com/ByArsT/Tuck/releases/download/v0.4.0/Tuck-0.4.0-arm64.dmg)** · [Release notes and SHA-256](https://github.com/ByArsT/Tuck/releases/tag/v0.4.0) · [简体中文](./README.md)
+**[Download Tuck 0.4.1 for Apple silicon](https://github.com/ByArsT/Tuck/releases/download/v0.4.1/Tuck-0.4.1-arm64.dmg)** · [Release notes and SHA-256](https://github.com/ByArsT/Tuck/releases/tag/v0.4.1) · [简体中文](./README.md)
 
 Requires macOS 14 or later. The app interface is in Simplified Chinese. This public preview is ad hoc signed. It has no Developer ID signature or Apple notarization, so macOS may block it. Keep system security protections enabled.
 
@@ -24,6 +24,10 @@ Requires macOS 14 or later. The app interface is in Simplified Chinese. This pub
   <source media="(prefers-color-scheme: dark)" srcset="./Dark.png">
   <img src="./Light.png" width="100%" alt="Previewing a PDF cover in the Tuck editor">
 </picture>
+
+## Finder refresh in 0.4.1
+
+This update addresses an issue where Finder could keep showing the old color after several edits. When replacing a custom icon, you may briefly see the default blue folder. The extra wait applies only when replacing one custom icon with another. See the [timings and test coverage](./CHANGELOG.md).
 
 ## Privacy and storage
 
